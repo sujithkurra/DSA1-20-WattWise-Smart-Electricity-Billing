@@ -1,6 +1,9 @@
 # WattWise: Smart Electricity Billing
 
-Team <number>: <name, roll no, GitHub username> x 3
+Team number:20
+Sujith Kurra - 2620080098 - sujithkurra
+B.V.S Tejesh - 2620080086 - bandaruvenkatasaitejesh
+Vishwatejamettu - 2620030038 - vishwatejamettu7-hash
 
 ## Abstract
 
