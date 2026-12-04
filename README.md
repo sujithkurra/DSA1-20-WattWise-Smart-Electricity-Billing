@@ -1,46 +1,32 @@
 # WattWise: Smart Electricity Billing
 
-> **Course:** DSA-1  
-> **Team:** [Add team number and member names/roll numbers]  
-> **Faculty:** [Add faculty mentor]
+Team <number>: <name, roll no, GitHub username> x 3
 
 ## Abstract
-WattWise is a smart electricity billing project. This repository will document the problem, algorithms, implementation, testing, and integration developed by the team. Replace this overview with your faculty-approved abstract and the exact scope/features.
 
-## Repository structure
-- `data/` — sample data and generator
-- `m1-hashing/` — hashing milestone
-- `m2-recursion/` — recursion milestone
-- `m3-technique/` — milestone 3 (rename to assigned technique)
-- `m4-technique/` — milestone 4 (rename to assigned technique)
-- `m5-binary-search/` — binary-search milestone
-- `m6-technique/` — milestone 6 (rename to assigned technique)
-- `integration/` — final combined program
-- `report/` — final report
+WattWise: Smart Electricity Billing is intended for electricity consumers and billing staff. It aims to answer questions such as electricity consumed during a billing period, estimated charges under the applicable tariff, and comparisons of usage or charges across periods. Replace this with your faculty-approved abstract and final scope.
 
-## Project scope
-[Describe the billing use case, inputs, tariff assumptions, billing outputs, and any smart features approved by faculty.]
+## How to run
 
-## Milestone progress
-| Milestone | Status |
-|---|---|
-| M1 – Hashing | Scaffold added; implementation pending |
-| M2 – Recursion | Scaffold added; implementation pending |
-| M3 | Pending assigned technique |
-| M4 | Pending assigned technique |
-| M5 – Binary Search | Scaffold added; implementation pending |
-| M6 | Pending assigned technique |
-| Integration & report | Pending |
+```bash
+# Compile the data generator from the repository root
+javac data/DataGenerator.java
 
-## Compile and run
-Add the Java compile/run commands after the application entry point is finalized.
+# Run it; optional arguments: count seed
+java -cp data DataGenerator 100 42
 
-## Team contributions
-| Member | GitHub username | Contribution |
-|---|---|---|
-| [Member] | [username] | [work] |
+# Add compile/run commands for the finalized application here
+```
 
-## Notes
-- Do not commit compiled `.class` files, credentials, or personal/confidential data.
-- Each milestone should include reference/brute-force and efficient solutions, tests, and a `NOTES.md` covering approach, Big-O, correctness, and measurements.
-- Replace all placeholders and confirm milestone techniques and deliverables against the faculty handout.
+## Progress
+
+| Week | Target | Status | Done by |
+|------|--------|--------|---------|
+| 1 | Data generator, M1 | In progress | |
+| 2 | M2 brute force | Not started | |
+| 3 | M2 complete | Not started | |
+| 4 | M3 | Not started | |
+| 5 | M4 | Not started | |
+| 6 | M5 | Not started | |
+| 7 | M6 | Not started | |
+| 8 | Integration, report, demo | Not started | |
