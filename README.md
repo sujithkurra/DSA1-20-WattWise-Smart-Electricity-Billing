@@ -35,7 +35,7 @@ The data generator accepts two optional arguments: record count and seed. Reusin
 |------|--------|--------|---------|
 | 1 | M1 - CO1: linear and binary search | Done | |
 | 2 | M2 - CO2: recursive aggregation | Done | |
-| 3 | M3 - seeded data generator and incident validation | Done | |
+| 3 | M3 - seeded data generator and incident validation | In progress | |
 | 4 | M4 - integrate modules and data flow | Not started | |
 | 5 | M5 - testing and operation-count verification | Not started | |
 | 6 | M6 - final review and demo rehearsal | Not started | |
