@@ -14,9 +14,12 @@ WattWise: Smart Electricity Billing is intended for electricity consumers and bi
 Run these commands from the repository root.
 
 ```bash
-# Generate 8 sample meter records using fixed seed 42
-javac DataGenerator.java
-java DataGenerator 8 42
+# Module 3 (M3): seeded data generator and incident validation
+javac DataGenerator.java Module3.java
+java Module3
+
+# Run with 8 records and fixed seed 42 (reproducible output)
+java Module3 8 42
 
 # Module 1 (CO1): linear search and binary search
 javac Module1.java
@@ -27,7 +30,7 @@ javac Module2.java
 java Module2
 ```
 
-The data generator accepts two optional arguments: record count and seed. Reusing the same seed reproduces the same sample records, including the injected invalid-reading incident.
+Module 3 accepts two optional arguments: record count and seed. The default values are 8 and 42. Reusing the same seed reproduces the same sample records, including the injected invalid-reading incident. The final generated record is intentionally invalid so the validation logic can report it.
 
 ## Progress
 
@@ -35,7 +38,7 @@ The data generator accepts two optional arguments: record count and seed. Reusin
 |------|--------|--------|---------|
 | 1 | M1 - CO1: linear and binary search | Done | |
 | 2 | M2 - CO2: recursive aggregation | Done | |
-| 3 | M3 - seeded data generator and incident validation | In progress | |
+| 3 | M3 - seeded data generator and incident validation | Done | B.V.S Tejesh |
 | 4 | M4 - integrate modules and data flow | Not started | |
 | 5 | M5 - testing and operation-count verification | Not started | |
 | 6 | M6 - final review and demo rehearsal | Not started | |
