@@ -1,6 +1,9 @@
 # Compiled Java files
 *.class
 
+# Java archives
+*.jar
+
 # Java build output
 /bin/
 /out/
