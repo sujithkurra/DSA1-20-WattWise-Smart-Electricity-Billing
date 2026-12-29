@@ -39,6 +39,6 @@ Module 3 accepts two optional arguments: record count and seed. The default valu
 | 1 | M1 - CO1: linear and binary search | Done | Sujith Kurra |
 | 2 | M2 - CO2: recursive aggregation | Done | Sujith Kurra |
 | 3 | M3 - seeded data generator and incident validation | Done | B.V.S Tejesh |
-| 4 | M4 - integrate modules and data flow | Not started | |
+| 4 | M4 - integrate modules and data flow | Done | B.V.S Tejesh |
 | 5 | M5 - testing and operation-count verification | Not started | |
 | 6 | M6 - final review and demo rehearsal | Not started | |
